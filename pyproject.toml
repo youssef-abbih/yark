@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yark"
+version = "1.0.0"
+description = "YAML-based directory scaffolding tool"
+authors = [
+    { name = "Youssef Abbih", email = "youssef.abbih@gmail.com" }
+]
+dependencies = [
+    "rich>=13.0.0"
+]
+requires-python = ">=3.8"
+readme = "README.md"
+license = { file="LICENSE" }
+
+[project.scripts]
+yark = "yark.cli:main"
