@@ -1,0 +1,13 @@
+project/:
+  - src/:
+      module1/:
+        - __init__.py
+        - utils.py
+      module2/:
+        - __init__.py
+        - helpers.py
+  - tests/:
+      - test_module1.py
+      - test_module2.py
+  - README.md
+  - setup.py

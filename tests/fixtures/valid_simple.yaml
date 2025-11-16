@@ -1,0 +1,4 @@
+project/:
+  - README.md
+  - main.py
+  - config.json

@@ -1,11 +1,19 @@
+black==25.11.0
+click==8.3.0
+coverage==7.11.3
 iniconfig==2.1.0
+isort==7.0.0
 markdown-it-py==3.0.0
 mdurl==0.1.2
+mypy_extensions==1.1.0
 packaging==25.0
+pathspec==0.12.1
+platformdirs==4.5.0
 pluggy==1.6.0
 Pygments==2.19.2
 pytest==8.4.1
+pytest-cov==7.0.0
+pytokens==0.3.0
 PyYAML==6.0.2
 rich==14.0.0
-# Editable install with no version control (yark==0.1.0)
--e /home/leond95/Dev/Python/yark
+-e git+ssh://git@github.com/youssef-abbih/yark.git@c35fd23c95f3c0b77e30391182d82ea058e6b647#egg=yark

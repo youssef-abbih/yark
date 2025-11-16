@@ -1,0 +1,4 @@
+project/:
+  - file.txt
+  - 12345
+  - true

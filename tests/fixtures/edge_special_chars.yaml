@@ -1,0 +1,5 @@
+project/:
+  - file-with-dash.txt
+  - file_with_underscore.py
+  - file.multiple.dots.js
+  - 123numeric.txt
