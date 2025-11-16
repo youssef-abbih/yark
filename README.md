@@ -1,6 +1,6 @@
 # Yark ðŸŒ³
 
-[![PyPI version](https://badge.fury.io/py/yark.svg)](https://badge.fury.io/py/yark)
+[![PyPI version](https://badge.fury.io/py/yark-scaffold.svg)](https://badge.fury.io/py/yark)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Tests](https://img.shields.io/badge/tests-passing-brightgreen.svg)]()
 
@@ -26,7 +26,7 @@ Define your project structure in YAML, and Yark safely creates and updates it â€
 
 ### Installation
 ```bash
-pip install yark
+pip install yark-scaffold
 ```
 
 ### Basic Usage
